@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔐 LOGIN PAGE -->
+<div id="loginPage" class="login-box">
+    <h2>🔐 Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- 📚 MAIN APP -->
+<div id="app" class="container" style="display:none;">
+    <h1>📚 Library Management System</h1>
+
+    <button onclick="logout()" class="logout">Logout</button>
+
+    <div class="form">
+        <input type="number" id="id" placeholder="Book ID">
+        <input type="text" id="name" placeholder="Book Name">
+        <input type="text" id="author" placeholder="Author">
+        <button onclick="addBook()">Add Book</button>
+    </div>
+
+    <div class="actions">
+        <input type="number" id="searchId" placeholder="Enter Book ID">
+        <button onclick="issueBook()">Issue</button>
+        <button onclick="returnBook()">Return</button>
+    </div>
+
+    <!-- 🔍 SEARCH BAR -->
+    <input type="text" id="searchBar" placeholder="Search by name..." onkeyup="searchBooks()">
+
+    <h2>Book List</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Author</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="bookTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

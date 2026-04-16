@@ -1,0 +1,73 @@
+body {
+    font-family: Arial;
+    background: #121212;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px black;
+}
+
+h1 {
+    color: #00e676;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    width: 180px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background: #00c853;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00e676;
+}
+
+.logout {
+    background: red;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #00c853;
+}
+
+td, th {
+    padding: 10px;
+}
+
+.delete-btn {
+    background: red;
+}
+
+/* Login */
+.login-box {
+    margin-top: 100px;
+}
+
+.login-box input {
+    display: block;
+    margin: 10px auto;
+}
